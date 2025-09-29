@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yiheng Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Page-2/fonts.css">
+</head>
+<body>
+    <div class="top">
+        <h2 class="site-name">YG</h2>
+        <div class="menu">
+            <a class="menu-links link1" href="#">Work</a>
+            <a class="menu-links link2" href="Page-2\about.html">About Me</a>
+            <a class="menu-links link3" href="https://www.linkedin.com/in/yihenggao/" target="_blank">LinkedIn</a>
+            <a class="menu-links link4" href="https://github.com/Yiheng-Gao" target="_blank">GitHub</a>
+            <div class="menu-links link5 dropdown">
+                <a href="#" class="dropbtn">Contact</a>
+                <div class="dropdown-content">
+                    <span>(519) 980-8808</span>
+                    <span>gao43@uwindsor.ca</span>
+                    <span>Windsor, ON</span>
+                </div>
+            </div>
+            <style>
+            /* Dropdown styles to fit menu */
+            .menu .dropdown {
+                position: relative;
+                display: inline-block;
+            }
+            .menu .dropbtn {
+                color: inherit;
+                text-decoration: none;
+                padding: 0;
+                background: none;
+                border: none;
+                font: inherit;
+                cursor: pointer;
+            }
+            .menu .dropdown-content {
+                display: none;
+                position: absolute;
+                background-color: #fff;
+                min-width: 180px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+                z-index: 1;
+                right: 0;
+                top: 100%;
+                border-radius: 6px;
+                padding: 10px 0;
+            }
+            .menu .dropdown-content span {
+                display: block;
+                padding: 8px 20px;
+                color: #222;
+                font-size: 15px;
+                white-space: nowrap;
+            }
+            .menu .dropdown-content span:hover {
+                background: #f3f3f3;
+            }
+            .menu .dropdown:hover .dropdown-content,
+            .menu .dropdown:focus-within .dropdown-content {
+                display: block;
+            }
+            </style>
+            <div class="none-media-block">
+                <div class="button">
+                    <div class="btn"></div>
+                    <div class="btn"></div>
+                    <div class="btn"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="theme">
+        <h1 class="headline">Hello, I'm Yiheng Gao.</h1>
+        <p class="headline-tag">A computer science graduate student who is interested in software development and data analysis. Here are my experiences and projects:</p>
+    </div>
+    <div class="arrow-bottom fa-solid fa-arrow-right"></div>
+
+    <div class="project">
+        <div class="project-left">
+            <p class="pr-left-text">01 / Adulterant Study of the Illicit Opioids and Stimulants (Internship)</p>
+            <p class="pr-left-theme-org-address">- The J Healthcare Initiative, Vancouver, BC</p>
+            <ul class="pr-left-text-theme">
+                <li>Built a full-stack web application for drug data analysis and visualization using Python, D3.js, Next.js and React</li>
+                <br>
+                <li>Automated the collection of drug datasets with 70,000+ records by building a web scraper with Selenium and Python</li>
+                <br>
+                <li>Deployed the application using Google Cloud (BigQuery, Cloud Run Function) and Firebase (App Hosting)</li>
+            </ul>
+
+            </p>
+            <div class="pr-left-buttons">
+                <a class="pr-left-btn" href="https://drugdbapp--drug-database-app.us-central1.hosted.app/" target="_blank">Website</a>
+                <a class="pr-left-btn" href="https://github.com/Yiheng-Gao/drug_database" target="_blank">GitHub</a>
+            </div>
+            <style>
+            .pr-left-buttons {
+                margin-top: 12px;
+                display: flex;
+                gap: 12px;
+            }
+            .pr-left-btn {
+                display: inline-block;
+                padding: 7px 18px;
+                background: #222;
+                color: #fff;
+                border-radius: 20px;
+                text-decoration: none;
+                font-size: 0.98em;
+                font-family: inherit;
+                transition: background 0.2s, color 0.2s;
+                border: none;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            }
+            .pr-left-btn:hover {
+                background: #444;
+                color: #ffd700;
+            }
+            </style>
+        </div>
+        <div class="project-right">
+            <img class="thumbnail" src="Images\drug_data.png">
+        </div>
+    </div>
+        <div class="project">
+        <div class="project-left">
+            <p class="pr-left-text">02 / Leader of IT Team (Volunteer)</p>
+            <p class="pr-left-theme-org-address">- Chinese Students and Scholars Association at University of Windsor, Windsor, ON</p>
+            <ul class="pr-left-text-theme">
+                <li>Led a team of 4 in developing the association’s website, including a campus forum for students</li>
+                <br>
+                <li>Developed and maintained the frontend pages with React, Next.js, TypeScript, and Ant Design</li>
+                <br>
+                <li>Deployed a serverless backend with AWS (DynamoDB, Cognito, Lambda, Amplify, AppSync GraphQL) to handle data access and user authentication</li>
+            </ul>
+
+            </p>
+            <div class="pr-left-buttons">
+                <a class="pr-left-btn" href="https://uwcssa.ca/" target="_blank">Website</a>
+                <a class="pr-left-btn" href="https://github.com/VsKendo/uwcssa_ca" target="_blank">GitHub</a>
+            </div>
+            <style>
+            .pr-left-buttons {
+                margin-top: 12px;
+                display: flex;
+                gap: 12px;
+            }
+            .pr-left-btn {
+                display: inline-block;
+                padding: 7px 18px;
+                background: #222;
+                color: #fff;
+                border-radius: 20px;
+                text-decoration: none;
+                font-size: 0.98em;
+                font-family: inherit;
+                transition: background 0.2s, color 0.2s;
+                border: none;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            }
+            .pr-left-btn:hover {
+                background: #444;
+                color: #ffd700;
+            }
+            </style>
+        </div>
+        <div class="project-right">
+            <img class="thumbnail" src="Images\cssa1.png">
+        </div>
+    </div>
+
+
+    <div class="project">
+        <div class="project-left">
+            <p class="pr-left-text">03 / An NLP based XAI Enhanced AutoML Integrated Decision Support System</p>
+            <p class="pr-left-theme-org-address">- University of Windsor, Windsor, ON</p>
+            <ul class="pr-left-text-theme">
+                Developed a financial decision support system combining NLP, AutoML (PyCaret), and Explainable AI (SHAP, LIME),
+enabling predictive analytics through natural language queries with transparent model explanations, achieving 88.8%
+accuracy and 95.8% AUC on credit approval dataset with profit-driven evaluation (EMPC)
+           
+
+            </p>
+        
+            <style>
+            .pr-left-buttons {
+                margin-top: 12px;
+                display: flex;
+                gap: 12px;
+            }
+            .pr-left-btn {
+                display: inline-block;
+                padding: 7px 18px;
+                background: #222;
+                color: #fff;
+                border-radius: 20px;
+                text-decoration: none;
+                font-size: 0.98em;
+                font-family: inherit;
+                transition: background 0.2s, color 0.2s;
+                border: none;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            }
+            .pr-left-btn:hover {
+                background: #444;
+                color: #ffd700;
+            }
+            </style>
+        </div>
+        <div class="project-right">
+            <img class="thumbnail" src="Images\xai.jpg">
+        </div>
+    </div>
+
+
+    
+   
+
+    <!-- LINK -->
+    <div class="page2-link">
+        <div class="wh">
+            <img class="chat" src="Page-2/chat.png">
+        </div>
+        <a class="not-active" href="Page-2/about.html">
+            <p class="text-link-theme">Learn About Me</p>
+        </a>
+    </div>
+    <!-- LINK -->
+    
+    <script src="main.js"></script>
+</body>
+</html>
